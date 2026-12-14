@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erick Henrique Schiavoni | Portfólio Pessoal</title>
+    <!-- Importação da folha de estilos externa em CSS3 puro -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho fixo com menu de navegação visível em toda a página -->
+    <header class="cabecalho">
+        <div class="container nav-container">
+            <a href="#sobre" class="logo">Erick<span>.dev</span></a>
+
+            <!-- Botão hambúrguer para menu responsivo em dispositivos móveis -->
+            <button id="btn-menu" class="btn-menu" aria-label="Abrir menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <!-- Menu principal interligando as 4 seções obrigatórias via âncoras -->
+            <nav id="menu-principal" class="menu">
+                <ul>
+                    <li><a href="#sobre" class="nav-link">Sobre mim</a></li>
+                    <li><a href="#formacao" class="nav-link">Formação</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botão para alternar entre tema claro e escuro via JavaScript -->
+            <button id="btn-tema" class="btn-tema" aria-label="Alternar tema">
+                🌙 Modo Escuro
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- SEÇÃO 1: SOBRE MIM (Informações pessoais, apresentação e hobbies) -->
+        <section id="sobre" class="secao">
+            <div class="container">
+                <h1>Sobre mim</h1>
+                <div class="sobre-grid">
+                    <div class="sobre-texto">
+                        <h2>Olá, eu sou o Erick Henrique Schiavoni</h2>
+                        <p>
+                            Moro em São Bernardo do Campo (SP) e atuo profissionalmente na área de 
+                            <strong>Marketing Digital</strong>, com especialização em Mídia Paga, 
+                            Performance e Retail Media (Google Ads, Meta Ads, LinkedIn Ads e DV360).
+                        </p>
+                        <p>
+                            Atualmente, uno minha experiência analítica de dados e campanhas ao 
+                            desenvolvimento de software, cursando tecnologia na <strong>UNINTER</strong> 
+                            com foco em programação, bancos de dados e ciência de dados.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Hobbies e Interesses</h3>
+                        <ul class="lista-destaque">
+                            <li><strong>Games & Emulação:</strong> Colecionismo e configuração de consoles portáteis e sistemas retrô (8-bit e 16-bit).</li>
+                            <li><strong>Transmissões ao Vivo:</strong> Produção de livestreams de jogos e organização de torneios semanais para a comunidade.</li>
+                            <li><strong>Hardware & DIY:</strong> Montagem de controles arcade customizados e diagnósticos automotivos via OBD2.</li>
+                            <li><strong>Idiomas & Música:</strong> Estudo de vocabulário em japonês e espanhol e cultura musical japonesa.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: FORMAÇÃO (Formação educacional recente, cursos e idiomas) -->
+        <section id="formacao" class="secao secao-alternada">
+            <div class="container">
+                <h1>Formação</h1>
+                <div class="cards-grid">
+                    <article class="card">
+                        <span class="tag">Em andamento</span>
+                        <h3>Ensino Superior em Tecnologia / Computação</h3>
+                        <p class="instituicao">Centro Universitário Internacional UNINTER</p>
+                        <p>
+                            Formação focada em Fundamentos da Programação Web (HTML5, CSS3, JavaScript), 
+                            Programação Orientada a Objetos em Java, Modelagem de Bancos de Dados SQL, 
+                            Engenharia de Software e Análise de Dados com Python.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag">Especialização Profissional</span>
+                        <h3>Mídia Paga, Performance & Retail Media</h3>
+                        <p class="instituicao">Certificações e Prática de Mercado</p>
+                        <p>
+                            Planejamento, otimização e análise de métricas em plataformas digitais: 
+                            Google Ads, Meta Ads, LinkedIn Ads, Display & Video 360 (DV360) e 
+                            ecossistemas de Retail Media.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag">Idiomas</span>
+                        <h3>Competências Linguísticas</h3>
+                        <ul class="lista-simples">
+                            <li><strong>Português:</strong> Nativo</li>
+                            <li><strong>Inglês:</strong> Leitura técnica e documentação</li>
+                            <li><strong>Espanhol:</strong> Estudo contínuo de vocabulário e compreensão</li>
+                            <li><strong>Japonês:</strong> Estudo básico de fonética e vocabulário</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: PORTFÓLIO (Links para trabalhos e projetos já realizados) -->
+        <section id="portfolio" class="secao">
+            <div class="container">
+                <h1>Portfólio</h1>
+                <p class="subtitulo">Alguns projetos acadêmicos e técnicos desenvolvidos recentemente:</p>
+                
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>Sistema Cofrinho em Java (POO)</h3>
+                        <p>
+                            Aplicação de console desenvolvida em Java aplicando herança, polimorfismo 
+                            e coleções para gerenciar moedas de diferentes países e converter valores para Real.
+                        </p>
+                        <a href="https://github.com/erick-schiavoni" target="_blank" rel="noopener noreferrer" class="btn-link">
+                            Ver no GitHub →
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Modelagem de Banco de Dados (MER & SQL)</h3>
+                        <p>
+                            Projeto de modelagem entidade-relacionamento e scripts SQL para gestão 
+                            operacional de uma rede hoteleira, incluindo reservas, hóspedes e serviços.
+                        </p>
+                        <a href="https://github.com/erick-schiavoni" target="_blank" rel="noopener noreferrer" class="btn-link">
+                            Ver no GitHub →
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Portfólio Web Responsivo</h3>
+                        <p>
+                            Este site pessoal desenvolvido do zero com HTML5 semântico, CSS3 moderno 
+                            (Flexbox/Grid e variáveis de tema) e JavaScript puro para validação e interatividade.
+                        </p>
+                        <a href="https://github.com/erick-schiavoni/portfolio-pessoal" target="_blank" rel="noopener noreferrer" class="btn-link">
+                            Repositório do Projeto →
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: CONTATO (Formulário obrigatório com validação em JavaScript) -->
+        <section id="contato" class="secao secao-alternada">
+            <div class="container">
+                <h1>Contato</h1>
+                <p class="subtitulo">Preencha o formulário abaixo para enviar uma mensagem:</p>
+
+                <!-- Atributo novalidate permite que nossa validação em JS controle as mensagens -->
+                <form id="form-contato" class="formulario" novalidate>
+                    <div class="campo-grupo">
+                        <label for="nome">Nome completo:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                        <small class="erro-msg" id="erro-nome"></small>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="exemplo@dominio.com">
+                        <small class="erro-msg" id="erro-email"></small>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+                        <small class="erro-msg" id="erro-mensagem"></small>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+
+                <!-- Caixa de confirmação exibida após simulação de envio bem-sucedido -->
+                <div id="feedback-envio" class="feedback-sucesso oculto" role="alert"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>© 2026 Erick Henrique Schiavoni — Desenvolvido com HTML5, CSS3 e JavaScript</p>
+        </div>
+    </footer>
+
+    <!-- Importação do script JavaScript ao final do body para garantir carregamento do DOM -->
+    <script src="script.js"></script>
+</body>
+</html>
