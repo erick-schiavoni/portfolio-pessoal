@@ -1,7 +1,4 @@
-/* =========================================================
-   VARIÁVEIS DE TEMA (CLARO E ESCURO)
-   Para que o usuário possa selecionar as cores dinamicamente via classe no body
-   ========================================================= */
+/* Variação de temas claro e escuro com seleção de cores dinamicamente via classe no body */
 :root {
     --bg-principal: #f8fafc;
     --bg-alternado: #eef2f6;
@@ -26,9 +23,7 @@ body.tema-escuro {
     --sombra: 0 4px 12px rgba(0, 0, 0, 0.35);
 }
 
-/* =========================================================
-   RESET BÁSICO E CONFIGURAÇÕES GERAIS
-   ========================================================= */
+/* Reset e configurações gerais */
 * {
     margin: 0;
     padding: 0;
@@ -56,9 +51,7 @@ body {
     margin: 0 auto;
 }
 
-/* =========================================================
-   CABEÇALHO E MENU DE NAVEGAÇÃO FIXO
-   ========================================================= */
+/* Header e menu fixo */
 .cabecalho {
     position: sticky;
     top: 0;
@@ -133,9 +126,7 @@ body {
     cursor: pointer;
 }
 
-/* =========================================================
-   SEÇÕES E CARDS
-   ========================================================= */
+/* Seções e cards */
 .secao {
     padding: 70px 0;
 }
@@ -240,9 +231,7 @@ body {
     text-decoration: underline;
 }
 
-/* =========================================================
-   FORMULÁRIO DE CONTATO E MENSAGENS DE VALIDAÇÃO
-   ========================================================= */
+/* Formulário e mensagem de validação */
 .formulario {
     max-width: 600px;
     background-color: var(--bg-card);
@@ -323,9 +312,7 @@ body {
     display: none;
 }
 
-/* =========================================================
-   RODAPÉ E RESPONSIVIDADE (MOBILE)
-   ========================================================= */
+/* Rodapé e ajustes mobile */
 .rodape {
     text-align: center;
     padding: 24px 0;
